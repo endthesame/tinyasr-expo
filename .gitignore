@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+ios/Frameworks/
+*.tgz
+*.wav
+*.pcm
+*.tzf*
+*.onnx*
+.DS_Store
+.env*
+.expo/
+/SHA256SUMS

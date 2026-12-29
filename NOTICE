@@ -1,0 +1,4 @@
+tinyasr-expo includes TinyASR (C API 10), distributed under Apache-2.0.
+https://github.com/dkaraush/tinyasr/tree/c2e03f26442ab2e4b9e14c3919a85eede2f86d84
+See LICENSE-TinyASR. The binaries are compiled from the unmodified Rust sources.
+Model weights and Silero VAD are distributed separately by their respective authors.

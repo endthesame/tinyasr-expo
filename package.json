@@ -1,0 +1,31 @@
+{
+  "name": "tinyasr-expo",
+  "version": "0.1.0",
+  "description": "On-device TinyASR speech recognition for Expo on iOS",
+  "private": true,
+  "license": "Apache-2.0",
+  "repository": "github:endthesame/tinyasr-expo",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "files": ["build/index.js", "build/index.d.ts", "expo-module.config.json", "ios/*.swift", "ios/*.podspec", "ios/Frameworks/TinyASR.xcframework", "LICENSE-TinyASR", "NOTICE", "SHA256SUMS"],
+  "scripts": {
+    "build": "tsc",
+    "build:ios": "bash scripts/build-tinyasr.sh",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "prepack": "npm run build && shasum -a 256 -c SHA256SUMS",
+    "pack:release": "bash scripts/package-release.sh"
+  },
+  "peerDependencies": {
+    "expo": "^58.0.0",
+    "expo-modules-core": "^58.0.0",
+    "react-native": "0.88.x"
+  },
+  "devDependencies": {
+    "expo": "58.0.22",
+    "expo-modules-core": "58.0.29",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "typescript": "6.0.3"
+  }
+}
